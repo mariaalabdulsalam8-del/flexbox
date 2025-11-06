@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: black;
+    width: 100%;
+    padding: 12px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+}
+header h1 {
+    color: aliceblue;
+}
+header nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px;
+    margin: 8px;
+}
+header nav a:hover{
+    background-color: rgb(203, 165, 118);
+    border-radius: 8px;
+    color: black;
+}
+header button{
+    background-color: rgb(203, 165, 118);
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px;
+    border: none;
+    min-width: 80px;
+}
+.container{
+    min-height: 100vh;
+    background-image: url(images/watches-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+}
+.container h1{
+    font-size: 3em;
+    color:  #fff;
+    text-shadow: 0 0 10px  #00000088;;
+}
+.container p{
+    box-shadow: 0 0 5px #00000088;
+    font-weight: 500;
+    color: #fff;
+}
+.container a{
+    min-width: 100px;
+    background-color: rgb(203, 165, 118);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.products{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 35px;
+    gap: 35px;
+    flex-wrap: wrap;
+    background-color: black;
+}
+.products .card{
+    width: 300px;
+    border-radius: 30px;
+}
+.products .card{
+    width: 300px;
+    border-radius: 30px;
+    background-color:rgb(203, 165, 118);
+    padding: 15px;
+
+}
+.products .card img{
+    width: 100%;
+    border-radius: 15px;
+
+}
+.products .card h1{
+    text-align: center;
+    color:rgb(125, 100, 69);
+    margin: 8px 0;
+}
+.products .card button{
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    color:rgb(203, 165, 118);
+    font-size: 18px;
+    padding: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+}
+.products .card button:hover{
+     background-color: rgb(203, 165, 118);
+      color: black;
+      border: black;
+}
